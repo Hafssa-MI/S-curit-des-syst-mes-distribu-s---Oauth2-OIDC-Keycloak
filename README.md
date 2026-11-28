@@ -101,4 +101,9 @@ La console d'administration est ensuite accessible sur `http://localhost:8080`. 
 - Désactivation de la sécurité pour le moment pour le test :
   * Affichage de tous les produits :
   ![img_14.png](img_14.png)
+- Ajout de la sécurité via  les classes SecurityConfig et JWTAuthController avec les memes config que le micro service Inventroy puis l'ajout de l'acces au cle public dans le fichier properties via la certif du realm keycloak
+- Ajout d'un OrderRestController dans le package Web
+- Ajout de quelques orders et test du h2 database
+    * H2 database du orders
+   ![img_15.png](img_15.png)
   
