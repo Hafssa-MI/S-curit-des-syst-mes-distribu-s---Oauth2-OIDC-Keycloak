@@ -90,4 +90,15 @@ La console d'administration est ensuite accessible sur `http://localhost:8080`. 
 - Création de silent-check-sso.html pour la gestion des redirections entre keycloak et frontend puis l'ajouter dans providers
 - Ajout d'un guard pour protéger les routes en saisiant les roles correspondants
 - Ajout de l'authentification et login/logout avec keycloak
-    
+
+
+---
+
+#### Création du microservice Order
+
+- Création du micro Service Order avec les dépendences : web, jpa, H2, Lombok, Eureka Discovery Client, Config Client, Oauth2 ressource server, Openfeign
+- Création des packages entities pour les entitiés Order et ProductItem, le package repository pour la gestion OrderRepository et ProductItemRepository, le package security, le package service, le package web , le package restclient pour l'utilisation de openfeign pour la communication entre les microservice via la classe InvetoryRestClient et le package model pour l'entité Productdans ce module
+- Désactivation de la sécurité pour le moment pour le test :
+  * Affichage de tous les produits :
+  ![img_14.png](img_14.png)
+  
