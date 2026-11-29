@@ -108,4 +108,4 @@ La console d'administration est ensuite accessible sur `http://localhost:8080`. 
    ![img_15.png](img_15.png)
    ![img_16.png](img_16.png)
 - Ajout de l'order au frontend
-  
+- Ajout d'un Feign interceptor pour recuperer le jwt et l'envoyer dans le header authorization parceque le FrontEnd envoie le JWT vers le service order, le service order lui meme va contacter l'inventory en envoyant le meme jwToken 
