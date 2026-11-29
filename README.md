@@ -106,4 +106,6 @@ La console d'administration est ensuite accessible sur `http://localhost:8080`. 
 - Ajout de quelques orders et test du h2 database
     * H2 database du orders
    ![img_15.png](img_15.png)
+   ![img_16.png](img_16.png)
+- Ajout de l'order au frontend
   

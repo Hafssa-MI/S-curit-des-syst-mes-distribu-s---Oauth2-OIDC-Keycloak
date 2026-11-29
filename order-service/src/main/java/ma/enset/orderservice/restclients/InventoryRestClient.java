@@ -3,6 +3,7 @@ package ma.enset.orderservice.restclients;
 import ma.enset.orderservice.model.Product;
 import org.springframework.cloud.openfeign.FeignClient;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
 
 import java.util.List;
 
@@ -10,4 +11,9 @@ import java.util.List;
 public interface InventoryRestClient {
     @GetMapping("/api/products")
  public List<Product> getAllProducts();
+
+    @GetMapping("/api/products/{id}")
+    Product findProductById(@PathVariable String id);
 }
+
+

@@ -29,7 +29,8 @@ public class OrderServiceApplication {
     @Bean
     CommandLineRunner commandLineRunner(OrderRepository orderRepository, ProductItemRepository productItemRepository, InventoryRestClient inventoryRestClient){
         return  args -> {
-            List<Product> allProducts = inventoryRestClient.getAllProducts();
+            //List<Product> allProducts = inventoryRestClient.getAllProducts();
+            List<String> productIds=List.of("P01","P02","P03");
             for(int i=0;i<5;i++){
                 Order order = Order.builder()
                         .id(UUID.randomUUID().toString())
@@ -37,11 +38,11 @@ public class OrderServiceApplication {
                         .state(OrderState.PENDING)
                         .build();
             Order savedOrder = orderRepository.save(order);
-            allProducts.forEach(p->{
+            productIds.forEach(pId->{
                 ProductItem productItem = ProductItem.builder()
-                        .productId(p.getId())
+                        .productId(pId)
                         .quantity(new Random().nextInt(20))
-                        .price(p.getPrice())
+                        .price(Math.random()*6000+100)
                         .order(savedOrder)
                         .build();
                 productItemRepository.save(productItem);

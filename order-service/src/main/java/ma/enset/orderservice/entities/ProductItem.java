@@ -3,6 +3,7 @@ package ma.enset.orderservice.entities;
 import com.fasterxml.jackson.annotation.JsonProperty;
 import jakarta.persistence.*;
 import lombok.*;
+import ma.enset.orderservice.model.Product;
 
 @Entity
 @NoArgsConstructor @AllArgsConstructor @Builder @Getter @Setter @ToString
@@ -15,4 +16,6 @@ public class ProductItem {
     private  Order order;
     private double price;
     private int quantity;
+    @Transient
+    private Product product;
 }
