@@ -59,7 +59,6 @@ La console d'administration est ensuite accessible sur `http://localhost:8080`. 
 - Démarrage du keycloak et création du realm : Bdcc-realm et client ecom-client-ang avec deux roles user et admin et deux users
     ![img_5.png](img_5.png)
     ![img_6.png](img_6.png)
-    ![img_7.png](img_7.png)
     * Authentification avec uername&password
     ![img_8.png](img_8.png)
     ![img_9.png](img_9.png)
